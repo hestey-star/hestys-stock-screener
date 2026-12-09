@@ -1,14 +1,4 @@
 ticker,flip_date,dagen_geleden,voorgaande_trend_dagen,prijs_bij_omslag,prijs_nu,sinds_omslag_pct,boven_ema,benchmark,relatieve_sterkte,volume_bevestigd,roic_pct,roic_trend,earnings_surprise_pct,earnings_beat,earnings_date,dagen_sinds_earnings,fair_value,afwijking_fair_value_pct,score
-CTSH,2026-12-04,1,25,66.02,63.88,-3.24,True,^GSPC,12.69,True,17.5,stijgend,1.7,True,2026-10-29,39,69.42,-8.0,7.44
-LMT,2026-12-03,2,19,618.28,618.24,-0.01,True,^GSPC,24.32,True,23.9,stijgend,6.0,True,2026-10-22,46,660.86,-6.4,6.96
-CSCO,2026-12-03,2,33,109.06,110.64,1.45,True,^GSPC,4.73,True,16.6,stijgend,5.7,True,2026-11-12,25,129.04,-14.3,6.7
-SRE,2026-12-03,2,19,81.81,81.79,-0.02,True,^GSPC,4.64,True,3.5,stijgend,15.5,True,2026-11-05,32,96.7,-15.4,6.67
-TDY,2026-12-03,2,19,683.78,649.61,-5.0,True,^GSPC,13.26,True,6.7,stijgend,9.0,True,2026-10-21,47,769.69,-15.6,6.57
-CRWD,2026-12-03,2,19,271.62,245.47,-9.63,True,^GSPC,24.41,True,-1199.3,onbekend,9.2,True,2026-11-23,14,253.61,-3.2,6.55
-NDSN,2026-12-03,2,19,338.59,328.0,-3.13,True,^GSPC,9.98,True,10.8,stijgend,5.0,True,2026-08-19,110,349.71,-6.2,6.19
-ODFL,2026-12-03,2,25,185.43,176.31,-4.92,False,^GSPC,3.89,True,24.1,dalend,2.3,True,2026-10-28,40,212.86,-17.2,5.79
-AKAM,2026-12-03,2,39,101.44,107.22,5.7,True,^GSPC,6.08,True,4.8,dalend,5.8,True,2026-11-05,32,131.87,-18.7,5.6
-FFIV,2026-12-03,2,25,391.9,395.88,1.02,True,^GSPC,1.83,True,23.3,dalend,3.9,True,2026-10-27,41,439.67,-10.0,5.52
-CNP,2026-12-04,1,20,41.88,41.83,-0.12,True,^GSPC,13.28,False,4.6,dalend,6.2,True,2026-10-27,41,44.13,-5.2,5.37
-URI,2026-12-03,2,19,1169.0,1135.06,-2.9,True,^GSPC,20.63,False,12.3,dalend,10.8,True,2026-10-21,47,1298.05,-12.6,5.08
-NUE,2026-12-04,1,20,274.16,266.56,-2.77,True,^GSPC,8.67,False,7.7,dalend,-0.5,False,2026-10-26,42,305.5,-12.7,4.93
+CTSH,2026-12-04,2,25,66.02,64.3,-2.61,True,^GSPC,5.6,True,17.5,stijgend,1.7,True,2026-10-29,40,69.42,-7.4,6.22
+CNP,2026-12-04,2,20,41.88,41.4,-1.15,True,^GSPC,12.53,False,4.6,dalend,6.2,True,2026-10-27,42,44.29,-6.5,4.62
+NUE,2026-12-04,2,20,274.16,263.76,-3.79,True,^GSPC,8.59,False,7.7,dalend,-0.5,False,2026-10-26,43,305.5,-13.7,4.21
