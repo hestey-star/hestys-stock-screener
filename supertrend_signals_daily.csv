@@ -1,4 +1,2 @@
 ticker,flip_date,dagen_geleden,voorgaande_trend_dagen,prijs_bij_omslag,prijs_nu,sinds_omslag_pct,boven_ema,benchmark,relatieve_sterkte,volume_bevestigd,roic_pct,roic_trend,earnings_surprise_pct,earnings_beat,earnings_date,dagen_sinds_earnings,fair_value,afwijking_fair_value_pct,score
-CTSH,2026-12-04,2,25,66.02,64.3,-2.61,True,^GSPC,5.6,True,17.5,stijgend,1.7,True,2026-10-29,40,69.42,-7.4,6.22
-CNP,2026-12-04,2,20,41.88,41.4,-1.15,True,^GSPC,12.53,False,4.6,dalend,6.2,True,2026-10-27,42,44.29,-6.5,4.62
-NUE,2026-12-04,2,20,274.16,263.76,-3.79,True,^GSPC,8.59,False,7.7,dalend,-0.5,False,2026-10-26,43,305.5,-13.7,4.21
+SY1.DE,2026-12-08,2,29,99.2,96.5,-2.72,True,^GDAXI,7.54,True,8.7,dalend,1.2,True,2022-08-02,1591,105.04,-8.1,5.03
