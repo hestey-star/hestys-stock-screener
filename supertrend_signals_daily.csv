@@ -1,2 +1,2 @@
 ticker,flip_date,dagen_geleden,voorgaande_trend_dagen,prijs_bij_omslag,prijs_nu,sinds_omslag_pct,boven_ema,benchmark,relatieve_sterkte,volume_bevestigd,roic_pct,roic_trend,earnings_surprise_pct,earnings_beat,earnings_date,dagen_sinds_earnings,fair_value,afwijking_fair_value_pct,score
-SY1.DE,2026-12-08,2,29,99.2,96.5,-2.72,True,^GDAXI,7.54,True,8.7,dalend,1.2,True,2022-08-02,1591,105.04,-8.1,5.03
+SKYD,2026-12-14,0,51,7.74,7.74,0.0,True,^GSPC,-15.49,True,4.1,stijgend,129.4,True,2026-11-09,35,8.86,-12.7,6.84
